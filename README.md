@@ -4,7 +4,7 @@
      Colour mode, so one file serves both GitHub themes. Regenerate with:
        python scripts/dotify.py "assets/portrait-source.png" -o assets/portrait \
          --cols 84 --contrast 1.16 --gamma 0.56 --shadow-lift 0.10 --detail 0.75 --floor 0.04 --color --reveal -->
-<img src="assets/portrait.svg" width="300" alt="Abhay Aditya, rendered as a dot matrix">
+<img src="assets/portrait.svg" width="390" alt="Abhay Aditya, rendered as a dot matrix">
 
 <br>
 
